@@ -119,19 +119,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </a>
 
         <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-xl">
-          <button type="button" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change">Torneos</button>
-          <button type="button" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change">Enfrentamientos</button>
-          <button type="button" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change">Ranking</button>
-          <button type="button" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change">Organizadores</button>
+          <a href="./Consultar%20torneos.html.html" class="font-label text-label-lg text-on-surface hover:text-primary no-underline transition-colors duration-state-change ease-state-change">Torneos</a>
+          <a href="./matchs%20y%20vetos.html.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary no-underline transition-colors duration-state-change ease-state-change">Enfrentamientos</a>
+          <a href="./Ranking%20general.html.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary no-underline transition-colors duration-state-change ease-state-change">Ranking</a>
+          <a href="./Crear%20torneo.html.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary no-underline transition-colors duration-state-change ease-state-change">Organizadores</a>
         </nav>
 
         <div class="flex items-center gap-sm shrink-0">
-          <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center px-md py-sm rounded-md bg-surface-container-high text-on-surface border border-outline-variant hover:bg-surface-container-highest active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+          <a href="./Inicio%20de%20sesi%C3%B3n.html.html" data-component-id="button-secondary" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center px-md py-sm rounded-md bg-surface-container-high text-on-surface no-underline border border-outline-variant hover:bg-surface-container-highest active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
             <span data-design-text-token="label-lg" class="font-label text-label-lg">Iniciar sesión</span>
-          </button>
-          <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-lg py-sm rounded-md bg-primary-container text-on-primary-container font-label hover:brightness-110 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-transform duration-state-change ease-state-change">
+          </a>
+          <a href="./Registro%20de%20usuarios.html.html" data-component-id="button-primary" data-component-variant="primary" class="inline-flex items-center justify-center px-lg py-sm rounded-md bg-primary-container text-on-primary-container no-underline font-label hover:brightness-110 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-transform duration-state-change ease-state-change">
             <span data-design-text-token="label-lg" class="font-label text-label-lg">Registrarse</span>
-          </button>
+          </a>
         </div>
       </div>
     </header>
@@ -158,13 +158,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </p>
 
             <div class="flex flex-wrap items-center gap-md pt-xs">
-              <button type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-sm px-lg py-md rounded-md bg-primary-container text-on-primary-container font-label hover:brightness-110 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-transform duration-state-change ease-state-change">
+              <a href="./Consultar%20torneos.html.html" data-component-id="button-with-icon" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-sm px-lg py-md rounded-md bg-primary-container text-on-primary-container no-underline font-label hover:brightness-110 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-transform duration-state-change ease-state-change">
                 <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">emoji_events</span>
                 <span data-design-text-token="label-lg" class="font-label text-label-lg">Explorar torneos</span>
-              </button>
-              <button type="button" data-component-id="button-secondary-lg" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm px-lg py-md rounded-md bg-surface-container-high text-on-surface border border-outline-variant hover:bg-surface-container-highest active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+              </a>
+              <a href="./Crear%20torneo.html.html" data-component-id="button-secondary-lg" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm px-lg py-md rounded-md bg-surface-container-high text-on-surface no-underline border border-outline-variant hover:bg-surface-container-highest active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
                 <span data-design-text-token="label-lg" class="font-label text-label-lg">Crear torneo</span>
-              </button>
+              </a>
             </div>
           </div>
 
@@ -187,10 +187,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 </div>
                 <div class="pt-sm border-t border-outline-variant/30 flex items-center justify-between gap-md">
                   <span data-design-text-token="body-sm" class="font-body text-body-sm text-outline">5v5 PC · Servidor LATAM</span>
-                  <button type="button" class="inline-flex items-center gap-xs px-md py-sm rounded-md bg-primary-container text-on-primary-container font-label text-label-md hover:brightness-110 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-transform duration-state-change ease-state-change">
+                  <a href="./Inscribirse%20a%20un%20torneo.html.html" class="inline-flex items-center gap-xs px-md py-sm rounded-md bg-primary-container text-on-primary-container no-underline font-label text-label-md hover:brightness-110 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-transform duration-state-change ease-state-change">
                     <span data-design-text-token="label-md">Inscribirse</span>
                     <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
-                  </button>
+                  </a>
                 </div>
               </div>
             </article>
@@ -210,7 +210,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg items-stretch">
           <!-- Module 1: Torneos -->
-          <button type="button" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-primary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
+          <a href="./Consultar%20torneos.html.html" data-component-id="card-interactive" data-component-variant="interactive" class="text-left no-underline p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-primary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
             <div class="flex flex-col gap-sm w-full">
               <div class="flex items-center justify-between gap-md">
                 <span class="material-symbols-outlined text-primary text-headline-lg" aria-hidden="true">emoji_events</span>
@@ -225,10 +225,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary">Ir a torneos</span>
               <span class="material-symbols-outlined text-primary text-body-lg" aria-hidden="true">arrow_forward</span>
             </div>
-          </button>
+          </a>
 
           <!-- Module 2: Inscripción -->
-          <button type="button" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-primary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
+          <a href="./Inscribirse%20a%20un%20torneo.html.html" data-component-id="card-interactive" data-component-variant="interactive" class="text-left no-underline p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-primary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
             <div class="flex flex-col gap-sm w-full">
               <div class="flex items-center justify-between gap-md">
                 <span class="material-symbols-outlined text-primary text-headline-lg" aria-hidden="true">how_to_reg</span>
@@ -243,10 +243,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary">Ir a inscripción</span>
               <span class="material-symbols-outlined text-primary text-body-lg" aria-hidden="true">arrow_forward</span>
             </div>
-          </button>
+          </a>
 
           <!-- Module 3: Enfrentamientos -->
-          <button type="button" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-secondary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
+          <a href="./generar_enfrentamientos%20_y_llaves.html.html" data-component-id="card-interactive" data-component-variant="interactive" class="text-left no-underline p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-secondary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
             <div class="flex flex-col gap-sm w-full">
               <div class="flex items-center justify-between gap-md">
                 <span class="material-symbols-outlined text-secondary text-headline-lg" aria-hidden="true">calendar_month</span>
@@ -261,10 +261,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <span data-design-text-token="label-lg" class="font-label text-label-lg text-secondary">Ver enfrentamientos</span>
               <span class="material-symbols-outlined text-secondary text-body-lg" aria-hidden="true">arrow_forward</span>
             </div>
-          </button>
+          </a>
 
           <!-- Module 4: Ranking -->
-          <button type="button" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-tertiary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
+          <a href="./Ranking%20general.html.html" data-component-id="card-interactive" data-component-variant="interactive" class="text-left no-underline p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-tertiary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
             <div class="flex flex-col gap-sm w-full">
               <div class="flex items-center justify-between gap-md">
                 <span class="material-symbols-outlined text-tertiary text-headline-lg" aria-hidden="true">leaderboard</span>
@@ -279,10 +279,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <span data-design-text-token="label-lg" class="font-label text-label-lg text-tertiary">Ver ranking</span>
               <span class="material-symbols-outlined text-tertiary text-body-lg" aria-hidden="true">arrow_forward</span>
             </div>
-          </button>
+          </a>
 
           <!-- Module 5: Organizadores -->
-          <button type="button" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-secondary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
+          <a href="./Gestionar%20usuarios.html.html" data-component-id="card-interactive" data-component-variant="interactive" class="text-left no-underline p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-secondary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
             <div class="flex flex-col gap-sm w-full">
               <div class="flex items-center justify-between gap-md">
                 <span class="material-symbols-outlined text-secondary text-headline-lg" aria-hidden="true">event_note</span>
@@ -297,10 +297,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <span data-design-text-token="label-lg" class="font-label text-label-lg text-secondary">Ir a organizadores</span>
               <span class="material-symbols-outlined text-secondary text-body-lg" aria-hidden="true">arrow_forward</span>
             </div>
-          </button>
+          </a>
 
           <!-- Module 6: Administración -->
-          <button type="button" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-tertiary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
+          <a href="./Corregir%20datos%20y%20ver%20resumen.html.html" data-component-id="card-interactive" data-component-variant="interactive" class="text-left no-underline p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-tertiary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
             <div class="flex flex-col gap-sm w-full">
               <div class="flex items-center justify-between gap-md">
                 <span class="material-symbols-outlined text-tertiary text-headline-lg" aria-hidden="true">admin_panel_settings</span>
@@ -315,7 +315,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <span data-design-text-token="label-lg" class="font-label text-label-lg text-tertiary">Acceso administrativo</span>
               <span class="material-symbols-outlined text-tertiary text-body-lg" aria-hidden="true">arrow_forward</span>
             </div>
-          </button>
+          </a>
         </div>
       </section>
 
