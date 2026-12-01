@@ -141,10 +141,11 @@
 </head>
 
 <body class="bg-background text-on-surface flex flex-col min-h-screen selection:bg-primary-container selection:text-white">
-  <?php include 'idex barra de navegacion.html'; ?>
+<?php include 'barra.html'; ?>
   <header class="fixed top-0 w-full z-50 pt-safe bg-surface-container-lowest/90 backdrop-blur-xl border-b border-outline-variant/60 shadow-[0_4px_20px_rgba(0,0,0,0.6)]">
-    <div class="h-16 px-margin flex items-center justify-between gap-space-sm">
-      <div class="flex items-center gap-space-sm min-w-0 flex-1"><img alt="Apex Esports Arena Logo" class="h-8 w-auto object-contain shrink-0 filter drop-shadow-[0_0_8px_rgba(255,94,0,0.3)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqWfM-wvQ-Dtsg1zPRN36fMUqCmEsS3M4GdgdsN0Ofwg3vXt_XfqMDEUikQJmyhRSiX80yHnYpEfUidN0u7Lx_b-BR5NM9TpZhFC0TJBPCJgJrRsQo1FiYMm_gEXQtOLKlLTF4NdeAo-zsf-aBpYvh1QIyKtXvDNS7fgjbvSK3z64zdlwhyK0QvcPH3BEiKYPhqiTtUEWef6BzewSjn-qcngtsM97PXmc2FSGoFd4">
+    <!-- <div class="h-16 px-margin flex items-center justify-between gap-space-sm">
+       <div class="flex items-center gap-space-sm min-w-0 flex-1">
+        <img alt="Apex Esports Arena Logo" class="h-8 w-auto object-contain shrink-0 filter drop-shadow-[0_0_8px_rgba(255,94,0,0.3)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqWfM-wvQ-Dtsg1zPRN36fMUqCmEsS3M4GdgdsN0Ofwg3vXt_XfqMDEUikQJmyhRSiX80yHnYpEfUidN0u7Lx_b-BR5NM9TpZhFC0TJBPCJgJrRsQo1FiYMm_gEXQtOLKlLTF4NdeAo-zsf-aBpYvh1QIyKtXvDNS7fgjbvSK3z64zdlwhyK0QvcPH3BEiKYPhqiTtUEWef6BzewSjn-qcngtsM97PXmc2FSGoFd4">
         <div class="flex flex-col min-w-0">
           <div class="flex items-center gap-1.5">
             <span class="font-mono-tag text-[10px] text-primary-container font-bold tracking-widest uppercase truncate">GAME
@@ -166,7 +167,7 @@
           <img alt="Profile"class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-container/40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyVQwJGfAi76FbxLLd5_rqCuUDpvXpa3A3DuiauYFKWJs9MhFier3Odp1vwiS8jnnHQ18EB12l-3Zpft0CI-gpxRRAa3piiJVjOa02JGlXzLycM12jzovS27f4CkrlDvW59vHF5jtvRiSTqZSaR_aat1T3ybkhkskJiuOPqnINZ-cgJbBarZ4JRrmGCD_V9VxI-A1SuYYBmdjysJxWH8WbxOyun_QkrF7MNu-BAWE">
         </div>
       </div>
-    </div>
+    </div> -->
   </header>
   <main class="flex flex-col relative w-full pt-16 bg-surface">
     <div class="flex flex-col w-full pb-24">

@@ -165,6 +165,7 @@ rel="stylesheet" />
 </head>
 
 <body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col">
+  <?php include 'barra.html'; ?> 
   <header class="fixed top-0 w-full z-50 pt-safe bg-[#0d0e13]/90 backdrop-blur-xl border-b border-[#292a30] shadow-[0_2px_12px_rgba(0,0,0,0.6)]">
     <div class="h-16 px-gutter-mobile flex items-center justify-between">
       <div class="flex items-center gap-space-sm min-w-0">

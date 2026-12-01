@@ -78,17 +78,18 @@
   </head>
 
   <body class="bg-background font-body-sm text-on-surface antialiased flex min-h-screen flex-col selection:bg-primary-container selection:text-on-primary">
+  <?php include 'index.html'; ?>
     <header class="fixed top-0 z-50 w-full bg-surface-container-lowest/85 pt-safe backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)]">
-      <div class="flex h-16 items-center justify-between gap-2 px-4">
+      <!--<div class="flex h-16 items-center justify-between gap-2 px-4">
         <div class="flex min-w-0 flex-1 items-center gap-2">
           <img alt="GameTournament Icon" class="h-8 w-auto shrink-0 object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XpygqtB-bfcnidEPtOs4YaMzI85kEe1cUA4x150FiO5rNTnH0t95EFvVUZG0FrvyCJCdoBOzQ28UK9ZA3gd5kPv7x1o2oDo_JjYQM1LvPQBkGRu9JxRKvtps0qXNVC80BaY6keTa_H89h3ZBIvV1MW5FgOEqeliqUKrLVhjl0EBdzGv7cyBNCGR194M50_oendvMN_6J693_cD5iSNWZr9nQkJetnxjdtl-w0j4ch2" />
           <div class="min-w-0">
             <div class="truncate text-[15px] font-bold uppercase tracking-tight text-primary">GAMETOUNAMENT</div>
             <div class="truncate text-[10px] uppercase tracking-[0.2em] text-on-surface-variant">Hall of Fame Elo</div>
           </div>
-        </div>
+        </div>-->
 
-        <div class="flex items-center gap-1 shrink-0">
+       <!-- <div class="flex items-center gap-1 shrink-0">
           <button aria-label="Notificaciones" class="flex h-10 w-10 items-center justify-center rounded-lg text-on-surface hover:text-primary-container">
             <span class="material-symbols-outlined text-[20px]">notifications</span>
           </button>
@@ -96,7 +97,7 @@
             <img alt="Profile" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8kvt0Um8iaKY84SQHDpijWEKzT1Bv6rqwc1VxkR6Pu41M-6sJubqg7IJ9PNmJ8ZYwNXzeKXcXq3R0rG0lGhtK4U4DSq0dWpJ2AVI0hEujW-dNHIx5bL41vq0XDyRZTck4vV5lUbzdsYu1MBJ3hX2Tkvu9q_pOyLEtpQsFTfxgi9sj0ntJcQWBWIgIrGS1pAf34xeHnkntnm_-4gJEQ2pfCSipE0HJoLQCcdgrhfw" />
           </div>
         </div>
-      </div>
+      </div>-->
     </header>
 
     <main class="relative flex w-full flex-1 flex-col space-y-4 bg-surface px-4 pb-24 pt-16">
