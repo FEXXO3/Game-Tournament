@@ -1,0 +1,335 @@
+<!DOCTYPE html><html lang="es" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game Tournament — Página Inicial</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#0f131d',
+        'on-surface': '#dfe2f1',
+        'surface-container-lowest': '#0a0e18',
+        'surface-container-low': '#171b26',
+        'surface-container': '#1c1f2a',
+        'surface-container-high': '#262a35',
+        'surface-container-highest': '#313540',
+        'on-surface-variant': '#e4bfb1',
+        'primary': '#ffb599',
+        'on-primary': '#5a1c00',
+        'primary-container': '#ff5e00',
+        'on-primary-container': '#240800',
+        'secondary': '#d3fbff',
+        'on-secondary': '#00363a',
+        'secondary-container': '#00eefc',
+        'on-secondary-container': '#00393e',
+        'tertiary': '#ffba20',
+        'on-tertiary': '#332200',
+        'error': '#ffb4ab',
+        'on-error': '#690005',
+        'error-container': '#93000a',
+        'on-error-container': '#ffdad6',
+        'outline': '#ab897d',
+        'outline-variant': '#5b4137',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Hanken Grotesk"', 'sans-serif'],
+        'label': ['"Space Grotesk"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+  <div class="min-h-[1024px] flex flex-col bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-surface-container-lowest border-b border-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-lg md:px-xl h-16 flex items-center justify-between gap-lg">
+        <a href="#top" class="flex items-center gap-md min-w-0">
+          <div class="w-9 h-9 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">sports_esports</span>
+          </div>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface tracking-tight truncate">Game Tournament</span>
+        </a>
+
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-xl">
+          <button type="button" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change ease-state-change">Torneos</button>
+          <button type="button" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change">Enfrentamientos</button>
+          <button type="button" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change">Ranking</button>
+          <button type="button" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change ease-state-change">Organizadores</button>
+        </nav>
+
+        <div class="flex items-center gap-sm shrink-0">
+          <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center px-md py-sm rounded-md bg-surface-container-high text-on-surface border border-outline-variant hover:bg-surface-container-highest active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Iniciar sesión</span>
+          </button>
+          <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-lg py-sm rounded-md bg-primary-container text-on-primary-container font-label hover:brightness-110 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-transform duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Registrarse</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 flex flex-col gap-3xl pb-3xl">
+
+      <!-- Hero Section -->
+      <section class="bg-surface-container-lowest border-b border-outline-variant/30">
+        <div class="max-w-7xl mx-auto px-lg md:px-xl py-2xl md:py-3xl grid grid-cols-1 lg:grid-cols-12 gap-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-lg">
+            <div class="flex flex-wrap items-center gap-sm">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-secondary-container text-on-secondary-container font-label uppercase">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Temporada Colombia 2026</span>
+              </span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Abierto a jugadores y organizadores</span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              Compite, organiza y escala en el <span class="text-primary">ranking nacional</span>
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              Crea torneos de videojuegos, inscribe tu escuadra en segundos, consulta horarios de enfrentamientos y accede a cada módulo de la plataforma desde un solo lugar.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-md pt-xs">
+              <button type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-sm px-lg py-md rounded-md bg-primary-container text-on-primary-container font-label hover:brightness-110 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-transform duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">emoji_events</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Explorar torneos</span>
+              </button>
+              <button type="button" data-component-id="button-secondary-lg" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm px-lg py-md rounded-md bg-surface-container-high text-on-surface border border-outline-variant hover:bg-surface-container-highest active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Crear torneo</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Featured Tournament Spotlight -->
+          <div class="lg:col-span-5">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl overflow-hidden bg-surface-container border border-outline-variant/50 flex flex-col">
+              <div class="relative">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBpaITKKol55Xmxc0oMTDhGmxGD83fhc9IyLM0yUST0T4x-d9ZMdHZ-ZgPoktzPCK5hYucoZao9TxbaZofMdSLGISiIZZCrRTXcm3j1fYbnVSwVa6AUzb1AjiVC5m_cgd6GlthJsw_QEpMf9ssN3aYBpH5zY31DzXXZYjw9KCG44-3jlGTtwBTLPORW-y3aYM6TnWanXarpAnoJ45imygkbGn9dm5X5Uzyri9l5JH296_Spwp-ZXSMqwA" alt="Escenario oficial de la Copa Invitational VALORANT Masters" class="w-full h-56 object-cover">
+              </div>
+              <div class="p-xl flex flex-col gap-md">
+                <div class="flex items-center justify-between gap-sm">
+                  <span data-component-id="badge-status-primary" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-xs px-sm py-xs rounded-sm bg-primary-container text-on-primary-container font-label uppercase">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Inscripción Abierta</span>
+                  </span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary tabular-nums">14/16 Cupos</span>
+                </div>
+                <div class="flex flex-col gap-xs">
+                  <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Copa Invitational VALORANT Masters</h2>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Nexus Esports League · Inicio 15 Nov · Prize Pool $1,500 USD</p>
+                </div>
+                <div class="pt-sm border-t border-outline-variant/30 flex items-center justify-between gap-md">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-outline">5v5 PC · Servidor LATAM</span>
+                  <button type="button" class="inline-flex items-center gap-xs px-md py-sm rounded-md bg-primary-container text-on-primary-container font-label text-label-md hover:brightness-110 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-transform duration-state-change ease-state-change">
+                    <span data-design-text-token="label-md">Inscribirse</span>
+                    <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Platform Interfaces Hub -->
+      <section aria-labelledby="interfaces-heading" class="max-w-7xl w-full mx-auto px-lg md:px-xl flex flex-col gap-xl">
+        <div class="flex flex-col gap-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-primary uppercase">Accesos de la plataforma</span>
+          <h2 id="interfaces-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Conecta con cada interfaz</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+            Selecciona el módulo que necesitas para competir, seguir tus partidas o administrar competencias.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg items-stretch">
+          <!-- Module 1: Torneos -->
+          <button type="button" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-primary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
+            <div class="flex flex-col gap-sm w-full">
+              <div class="flex items-center justify-between gap-md">
+                <span class="material-symbols-outlined text-primary text-headline-lg" aria-hidden="true">emoji_events</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary uppercase">Competencias</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Torneos disponibles</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Explora competencias abiertas, en curso y finalizadas con filtros por juego, cupos y premios.
+              </p>
+            </div>
+            <div class="pt-md border-t border-outline-variant/30 flex items-center justify-between gap-md w-full">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary">Ir a torneos</span>
+              <span class="material-symbols-outlined text-primary text-body-lg" aria-hidden="true">arrow_forward</span>
+            </div>
+          </button>
+
+          <!-- Module 2: Inscripción -->
+          <button type="button" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-primary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
+            <div class="flex flex-col gap-sm w-full">
+              <div class="flex items-center justify-between gap-md">
+                <span class="material-symbols-outlined text-primary text-headline-lg" aria-hidden="true">how_to_reg</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary uppercase">Jugadores</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Inscripción a torneos</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Registra tu escuadra o participación individual en competencias con cupo disponible.
+              </p>
+            </div>
+            <div class="pt-md border-t border-outline-variant/30 flex items-center justify-between gap-md w-full">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary">Ir a inscripción</span>
+              <span class="material-symbols-outlined text-primary text-body-lg" aria-hidden="true">arrow_forward</span>
+            </div>
+          </button>
+
+          <!-- Module 3: Enfrentamientos -->
+          <button type="button" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-secondary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
+            <div class="flex flex-col gap-sm w-full">
+              <div class="flex items-center justify-between gap-md">
+                <span class="material-symbols-outlined text-secondary text-headline-lg" aria-hidden="true">calendar_month</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-outline uppercase">GMT-5 Colombia</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Enfrentamientos y horarios</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Consulta próximas partidas, llaves de eliminación, cruces de grupos y resultados oficiales.
+              </p>
+            </div>
+            <div class="pt-md border-t border-outline-variant/30 flex items-center justify-between gap-md w-full">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-secondary">Ver enfrentamientos</span>
+              <span class="material-symbols-outlined text-secondary text-body-lg" aria-hidden="true">arrow_forward</span>
+            </div>
+          </button>
+
+          <!-- Module 4: Ranking -->
+          <button type="button" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-tertiary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
+            <div class="flex flex-col gap-sm w-full">
+              <div class="flex items-center justify-between gap-md">
+                <span class="material-symbols-outlined text-tertiary text-headline-lg" aria-hidden="true">leaderboard</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-tertiary uppercase">Clasificación</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Ranking nacional</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Revisa la tabla general de posiciones, victorias acumuladas, estadísticas y trofeos.
+              </p>
+            </div>
+            <div class="pt-md border-t border-outline-variant/30 flex items-center justify-between gap-md w-full">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-tertiary">Ver ranking</span>
+              <span class="material-symbols-outlined text-tertiary text-body-lg" aria-hidden="true">arrow_forward</span>
+            </div>
+          </button>
+
+          <!-- Module 5: Organizadores -->
+          <button type="button" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-secondary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
+            <div class="flex flex-col gap-sm w-full">
+              <div class="flex items-center justify-between gap-md">
+                <span class="material-symbols-outlined text-secondary text-headline-lg" aria-hidden="true">event_note</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary uppercase">Gestión</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Panel de organizadores</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Crea torneos, aprueba o rechaza inscripciones, genera llaves y registra marcadores en vivo.
+              </p>
+            </div>
+            <div class="pt-md border-t border-outline-variant/30 flex items-center justify-between gap-md w-full">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-secondary">Ir a organizadores</span>
+              <span class="material-symbols-outlined text-secondary text-body-lg" aria-hidden="true">arrow_forward</span>
+            </div>
+          </button>
+
+          <!-- Module 6: Administración -->
+          <button type="button" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left p-xl rounded-lg bg-surface-container border border-outline-variant/50 hover:border-tertiary/60 hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change flex flex-col justify-between gap-lg h-full">
+            <div class="flex flex-col gap-sm w-full">
+              <div class="flex items-center justify-between gap-md">
+                <span class="material-symbols-outlined text-tertiary text-headline-lg" aria-hidden="true">admin_panel_settings</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-tertiary uppercase">Moderación</span>
+              </div>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Administración</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Supervisa cuentas y roles, resuelve desacuerdos en partidas y corrige resultados o horarios.
+              </p>
+            </div>
+            <div class="pt-md border-t border-outline-variant/30 flex items-center justify-between gap-md w-full">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-tertiary">Acceso administrativo</span>
+              <span class="material-symbols-outlined text-tertiary text-body-lg" aria-hidden="true">arrow_forward</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant/30 py-xl px-lg md:px-xl">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-md font-body text-body-sm text-outline">
+        <span>Game Tournament · Plataforma de Torneos de Videojuegos en Colombia</span>
+        <span>Cumplimiento Ley 1581 de 2012 y Ley 2507 de 2025</span>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
